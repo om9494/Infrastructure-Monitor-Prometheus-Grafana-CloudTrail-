@@ -1,0 +1,5 @@
+boto3
+prometheus_client
+requests
+python-dotenv
+flask
